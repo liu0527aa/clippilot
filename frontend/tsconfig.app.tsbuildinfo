@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/vite-env.d.ts","./src/components/clipreviewpanel.tsx","./src/components/executiontimeline.tsx","./src/components/exportpanel.tsx","./src/components/transcriptpanel.tsx","./src/hooks/usejobevents.ts","./src/pages/clippilotpage.tsx","./src/services/api.ts","./src/types/index.ts"],"version":"5.9.3"}

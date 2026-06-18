@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+
+# Environment / secrets
+.env
+*.env.local
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# pytest
+.pytest_cache/
+htmlcov/
+.coverage
+*.cover
+
+# IDE / tools
+.trae/
+._agent/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime uploads & exports (user data, not source)
+app/uploads/
+app/exports/
+
+# Test artifacts
+test_frames/
+test_video.mp4
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# misc
+*.log
